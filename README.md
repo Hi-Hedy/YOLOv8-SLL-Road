@@ -32,14 +32,6 @@ To enhance model generalization and mitigate overfitting, we performed data augm
 
 The GPR-Road dataset comprises a total of **5,270 samples**:
 
-| Split | Source | Count |
-|-------|--------|-------|
-| **Train/Val (Internal)** | FDTD simulated | 3,200 |
-| | Field-measured | 1,000 |
-| | Augmented | 543 |
-| | *Subtotal* | *4,743* (split 7:2) |
-| **Test (External)** | Public samples | 527 |
-
 > The 527 public test samples serve as an independent external test set, not involved in training/validation or hyperparameter tuning.
 
 ### Download
@@ -116,39 +108,15 @@ python datasets/defects/val.py
 yolo val model=weights/best.pt data=datasets/defects/defects.yaml
 ```
 
----
-
-## 6. Project Structure
-
-```
-ultralytics-main-SLL/
-├── ultralytics/
-│   ├── nn/
-│   │   ├── extra_modules/
-│   │   │   ├── ScConv.py                # SCConv, C2f_SCConv, Bottleneck_SCConv
-│   │   │   └── LSKAttention.py          # LSKA attention module
-│   │   ├── modules/                     # Standard YOLOv8 modules
-│   │   └── tasks.py                     # Model parser
-│   ├── utils/
-│   │   ├── loss.py                      # Varifocal Loss + WIoU-integrated BboxLoss
-│   │   └── metrics.py                   # WIoU v3 bbox_iou implementation
-├── datasets/defects/
-│   ├── defects.yaml                     # Dataset configuration
-│   ├── train_defects.py                 # Training script
-│   ├── val.py                           # Validation script
-│   └── predict.py                       # Inference script
-├── requirements.txt
-├── setup.py
-└── README.md
 ```
 
 ---
 
-## 7. License
+## 6. License
 
 This project is released under the [AGPL-3.0](LICENSE) license, following Ultralytics YOLOv8.
 
-## 8. Citation
+## 7. Citation
 
 If you use this work in your research, please cite:
 
