@@ -98,25 +98,12 @@ SEED = None     # No fixed seed
 
 ---
 
-## 5. Evaluation
 
-```bash
-# Validate trained model
-python datasets/defects/val.py
-
-# Or via YOLO CLI
-yolo val model=weights/best.pt data=datasets/defects/defects.yaml
-```
-
-```
-
----
-
-## 6. License
+## 5. License
 
 This project is released under the [AGPL-3.0](LICENSE) license, following Ultralytics YOLOv8.
 
-## 7. Citation
+## 6. Citation
 
 If you use this work in your research, please cite:
 
